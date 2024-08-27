@@ -4,4 +4,4 @@ Note: Following the official release of the latest I-D in the series (as of Augu
 
 ### Table of contents
 
-  - [Example implementation content](implementation.md)
+  - [Example implementation content](implementation)
